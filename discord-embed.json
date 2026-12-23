@@ -45,8 +45,7 @@
                 "label": "Website",
                 "url": "https://sagitariogal.github.io",
                 "emoji": {
-                  "id": "1551672260799234130",
-                  "name": "sparkleicon"
+                  "name": "🌐"
                 }
               },
               {
@@ -55,8 +54,7 @@
                 "label": "Comms",
                 "url": "https://sagitariogal.github.io/#commissions",
                 "emoji": {
-                  "id": "1551672260799234130",
-                  "name": "sparkleicon"
+                  "name": "📝"
                 }
               },
               {
@@ -65,8 +63,7 @@
                 "label": "Shop",
                 "url": "https://ko-fi.com/sagitariogal",
                 "emoji": {
-                  "id": "1551672260799234130",
-                  "name": "sparkleicon"
+                  "name": "🎨"
                 }
               },
               {
@@ -75,8 +72,7 @@
                 "label": "Insta",
                 "url": "https://instagram.com/sagitariogal",
                 "emoji": {
-                  "id": "1551672182088798239",
-                  "name": "instagramicon"
+                  "name": "📷"
                 }
               }
             ]
